@@ -2388,5 +2388,6 @@ export const WORDS: readonly string[] = [
   "youth",
   "zebra",
   "zesty",
+  "zilch",
   "zonal",
 ];
