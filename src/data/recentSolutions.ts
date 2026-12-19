@@ -1,4 +1,4 @@
-// Wordle answers for the past year (2025-07-15 through 2026-12-11),
+// Wordle answers for the past year (2025-07-15 through 2026-12-18),
 // compiled from public Wordle archive sites (wordlegroup.com,
 // stuckonwordle.com, beebom.com) and cross-checked against puzzle numbering
 // (day 0 = "cigar" on 2021-06-19). Used to de-prioritize recently-used
@@ -526,4 +526,11 @@ export const RECENT_SOLUTIONS: readonly RecentSolution[] = [
   { date: "2026-12-09", word: "quiet" },
   { date: "2026-12-10", word: "sappy" },
   { date: "2026-12-11", word: "zilch" },
+  { date: "2026-12-12", word: "agave" },
+  { date: "2026-12-13", word: "remap" },
+  { date: "2026-12-14", word: "vista" },
+  { date: "2026-12-15", word: "afire" },
+  { date: "2026-12-16", word: "layup" },
+  { date: "2026-12-17", word: "vroom" },
+  { date: "2026-12-18", word: "tread" },
 ];
