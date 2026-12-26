@@ -1342,6 +1342,7 @@ export const WORDS: readonly string[] = [
   "never",
   "newer",
   "newly",
+  "nexus",
   "nicer",
   "niche",
   "niece",
